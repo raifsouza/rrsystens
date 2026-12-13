@@ -1,0 +1,36 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "rrsystens-site": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "rr",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/rrsystens-site",
+            "index": "src/index.html",
+            "browser": "src/main.ts",
+            "polyfills": ["zone.js"],
+            "tsConfig": "tsconfig.app.json",
+            "assets": [{"glob": "**/*", "input": "public"}],
+            "styles": ["src/styles.scss"]
+          },
+          "configurations": {
+            "production": {"budgets": [{"type": "initial", "maximumWarning": "900kB", "maximumError": "1.5MB"}, {"type": "anyComponentStyle", "maximumWarning": "12kB", "maximumError": "20kB"}], "outputHashing": "all"},
+            "development": {"optimization": false, "extractLicenses": false, "sourceMap": true}
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {"builder": "@angular/build:dev-server", "configurations": {"production": {"buildTarget": "rrsystens-site:build:production"}, "development": {"buildTarget": "rrsystens-site:build:development"}}, "defaultConfiguration": "development"}
+      }
+    }
+  },
+  "cli": {
+    "analytics": "eb614773-b803-4539-a863-6ef7f7c14bf2"
+  }
+}
