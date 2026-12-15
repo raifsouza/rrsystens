@@ -86,7 +86,7 @@ interface Project {
     </div></section>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="#inicio" aria-label="RRSystens - início"><img class="brand-logo footer-brand-logo" src="/images/brand/rrsystens-logo.webp" alt="RRSystens — Tecnologia & Desenvolvimento" /></a><p>Transformamos ideias em<br>soluções digitais.</p><a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a></div><div class="footer-bottom"><span>© {{currentYear}} RRSystens. Todos os direitos reservados.</span><span>FEITO COM <b>◆</b> E TECNOLOGIA.</span></div></div></footer>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="#inicio" aria-label="RRSystens - início"><img class="brand-logo footer-brand-logo" src="/images/brand/rrsystens-logo.png" alt="RRSystens — Tecnologia & Desenvolvimento" /></a><p>Transformamos ideias em<br>soluções digitais.</p><a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a></div><div class="footer-bottom"><span>© {{currentYear}} RRSystens. Todos os direitos reservados.</span><span>FEITO COM <b>◆</b> E TECNOLOGIA.</span></div></div></footer>
 
   <a class="whatsapp-float" *ngIf="whatsappConfigured" [href]="whatsappUrl" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">✆</a>
 
