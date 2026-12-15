@@ -16,7 +16,7 @@ interface Project {
   <header class="site-header" [class.scrolled]="scrolled">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio" aria-label="RRSystens - início" (click)="closeMenu()">
-        <span class="brand-mark">RR<span>.</span></span><span class="brand-name">RRSYSTENS<small>TECNOLOGIA & DESENVOLVIMENTO</small></span>
+        <img class="brand-logo" src="/images/brand/rrsystens-logo.png" alt="RRSystens — Tecnologia & Desenvolvimento" />
       </a>
       <button class="menu-toggle" type="button" (click)="menuOpen = !menuOpen" [attr.aria-expanded]="menuOpen" aria-label="Abrir menu"><span></span><span></span><span></span></button>
       <nav class="main-nav" [class.open]="menuOpen" aria-label="Navegação principal">
@@ -27,25 +27,21 @@ interface Project {
   </header>
 
   <main>
-    <section class="hero section" id="inicio">
-      <div class="hero-grid"></div><div class="hero-glow"></div>
-      <div class="container hero-layout">
-        <div class="hero-copy reveal">
+    <section class="hero section hero-showcase" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="container hero-showcase-inner">
+        <div class="hero-showcase-heading">
           <div class="eyebrow"><span class="pulse-dot"></span> TECNOLOGIA FEITA PARA EVOLUIR</div>
-          <h1>Ideias fortes.<br><span class="gradient-text">Soluções digitais</span><br>inteligentes.</h1>
-          <p class="hero-lead">Desenvolvemos sites, aplicativos e sistemas sob medida para transformar desafios em oportunidades de negócio.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#portfolio">Explore nossos projetos <span>↗</span></a><a class="button button-ghost" href="#contato">Conte sua ideia <span>→</span></a></div>
-          <div class="hero-proof"><div class="proof-avatars"><span>W</span><span>M</span><span>S</span></div><p><strong>Da ideia à implantação.</strong><br><small>Desenvolvimento próximo e personalizado.</small></p></div>
+          <h1>Seu próximo projeto<br>começa com <span class="gradient-text">tecnologia.</span></h1>
+          <p class="hero-lead">Conheça como a RRSystens transforma ideias em sites, aplicativos e sistemas para impulsionar negócios.</p>
         </div>
-        <div class="hero-art reveal" aria-label="Ilustração abstrata de tecnologia e interfaces digitais">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-          <div class="floating-tag tag-top"><i class="tag-icon">⌘</i><span>Desenvolvimento<br><b>personalizado</b></span></div>
-          <div class="device-screen">
-            <div class="screen-top"><div class="screen-dots"><i></i><i></i><i></i></div><span>rrsystens.dev</span><b>•••</b></div>
-            <div class="screen-content"><div class="screen-label">DIGITAL EXPERIENCE / 01</div><div class="screen-title">Build what<br><em>comes next.</em></div><div class="screen-line"></div><div class="screen-bottom"><span>WEB · MOBILE · SYSTEMS</span><b>RR<span>.</span></b></div></div>
-          </div>
-          <div class="floating-tag tag-bottom"><span class="tag-check">✓</span><span>Experiência<br><b>em múltiplos segmentos</b></span></div>
-          <div class="art-cross cross-a">+</div><div class="art-cross cross-b">+</div><div class="art-caption">DESIGN / ENGINEERING / IMPACT</div>
+        <a class="hero-banner-link" href="#portfolio" aria-label="Conheça os projetos da RRSystens">
+          <img class="hero-banner-image" src="/images/brand/rrsystens-banner.png" alt="RRSystens — soluções digitais para sua empresa. Desenvolvimento de sites, aplicativos e sistemas personalizados, apresentado em notebook e smartphone." fetchpriority="high" />
+        </a>
+        <div class="hero-showcase-actions">
+          <a class="button button-primary" href="#portfolio">Explore nossos projetos <span>↗</span></a>
+          <a class="button button-ghost" href="#contato">Vamos conversar <span>→</span></a>
         </div>
       </div>
       <div class="container hero-bottom"><span>SCROLL PARA EXPLORAR</span><div class="scroll-line"></div><span>01 — 06</span></div>
@@ -90,7 +86,7 @@ interface Project {
     </div></section>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="#inicio"><span class="brand-mark">RR<span>.</span></span><span class="brand-name">RRSYSTENS<small>TECNOLOGIA & DESENVOLVIMENTO</small></span></a><p>Transformamos ideias em<br>soluções digitais.</p><a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a></div><div class="footer-bottom"><span>© {{currentYear}} RRSystens. Todos os direitos reservados.</span><span>FEITO COM <b>◆</b> E TECNOLOGIA.</span></div></div></footer>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="#inicio" aria-label="RRSystens - início"><img class="brand-logo footer-brand-logo" src="/images/brand/rrsystens-logo.webp" alt="RRSystens — Tecnologia & Desenvolvimento" /></a><p>Transformamos ideias em<br>soluções digitais.</p><a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a></div><div class="footer-bottom"><span>© {{currentYear}} RRSystens. Todos os direitos reservados.</span><span>FEITO COM <b>◆</b> E TECNOLOGIA.</span></div></div></footer>
 
   <a class="whatsapp-float" *ngIf="whatsappConfigured" [href]="whatsappUrl" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">✆</a>
 
